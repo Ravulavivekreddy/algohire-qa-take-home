@@ -29,3 +29,4 @@ All three exploratory sessions were run but were shorter than 45-60 minutes (Ses
 
 ## AI use
 I used Claude (AI) to draft documents, run API calls, write the SQL and automation, and edit the video.
+I checked its output by re-running the Postman chained flow, Newman, the Node tests and the SQL queries myself, and by reproducing the main bugs by hand.
